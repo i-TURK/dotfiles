@@ -1,0 +1,10 @@
+.claude/plugins/cache/
+.claude/plugins/blocklist*
+.claude/plugins/install-counts-cache.json
+.claude/cache/
+.claude/history.jsonl
+.claude/stats-cache.json
+.claude/telemetry/
+.claude/usage-data/
+.claude/todos/
+.claude/session-env/

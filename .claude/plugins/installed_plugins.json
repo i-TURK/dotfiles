@@ -1,0 +1,125 @@
+{
+  "version": 2,
+  "plugins": {
+    "dotnet-skills@dotnet-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\dotnet-skills\\dotnet-skills\\1.3.0",
+        "version": "1.3.0",
+        "installedAt": "2026-02-26T16:19:22.692Z",
+        "lastUpdated": "2026-02-26T16:19:22.692Z",
+        "gitCommitSha": "e73d978e58da619b2164d19eb162e668c9f27b14"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\context7\\55b58ec6e564",
+        "version": "55b58ec6e564",
+        "installedAt": "2026-02-26T16:20:04.055Z",
+        "lastUpdated": "2026-02-26T16:20:04.055Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\55b58ec6e564",
+        "version": "55b58ec6e564",
+        "installedAt": "2026-02-26T16:20:20.435Z",
+        "lastUpdated": "2026-02-26T16:20:20.435Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\4.3.1",
+        "version": "4.3.1",
+        "installedAt": "2026-02-26T16:20:38.888Z",
+        "lastUpdated": "2026-02-26T16:20:38.888Z",
+        "gitCommitSha": "e4a2375cb705ca5800f0833528ce36a3faf9017a"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\feature-dev\\55b58ec6e564",
+        "version": "55b58ec6e564",
+        "installedAt": "2026-02-26T16:20:47.190Z",
+        "lastUpdated": "2026-02-26T16:20:47.190Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\code-simplifier\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-26T16:21:14.024Z",
+        "lastUpdated": "2026-02-26T16:21:14.024Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\playwright\\55b58ec6e564",
+        "version": "55b58ec6e564",
+        "installedAt": "2026-02-26T16:22:48.050Z",
+        "lastUpdated": "2026-02-26T16:22:48.050Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\security-guidance\\55b58ec6e564",
+        "version": "55b58ec6e564",
+        "installedAt": "2026-02-26T16:23:01.617Z",
+        "lastUpdated": "2026-02-26T16:23:01.617Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "typescript-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\typescript-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-26T16:23:17.359Z",
+        "lastUpdated": "2026-02-26T16:23:17.359Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\claude-md-management\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-26T16:23:51.503Z",
+        "lastUpdated": "2026-02-26T16:23:51.503Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "claude-code-setup@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\claude-code-setup\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-26T16:24:20.321Z",
+        "lastUpdated": "2026-02-26T16:24:20.321Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "csharp-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\cloud\\.claude\\plugins\\cache\\claude-plugins-official\\csharp-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-26T16:24:44.953Z",
+        "lastUpdated": "2026-02-26T16:24:44.953Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ]
+  }
+}

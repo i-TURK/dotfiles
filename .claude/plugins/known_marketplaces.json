@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "C:\\Users\\cloud\\.claude\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-02-27T14:19:45.107Z"
+  },
+  "dotnet-skills": {
+    "source": {
+      "source": "github",
+      "repo": "Aaronontheweb/dotnet-skills"
+    },
+    "installLocation": "C:\\Users\\cloud\\.claude\\plugins\\marketplaces\\dotnet-skills",
+    "lastUpdated": "2026-02-26T16:19:00.990Z"
+  }
+}
